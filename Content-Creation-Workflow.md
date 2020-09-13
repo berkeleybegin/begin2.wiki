@@ -1,5 +1,3 @@
-# Content Creation Workflow
-
 [The CMS currently exists here](https://festive-euler-7b8047.netlify.app/admin). If you do not have access to this, but believe that you should, please email me at `arushisomani@berkeley.edu`.
 
 ## About the CMS
